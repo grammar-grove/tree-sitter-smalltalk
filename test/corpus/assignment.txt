@@ -112,12 +112,13 @@ test
 Assignment after keyword method declaration
 ================================================================================
 a: arg
-  x:= a
+  x := a
 --------------------------------------------------------------------------------
 
 (method
-  (unary_selector
-    (unary_identifier))
+  (keyword_selector
+    (keyword)
+    (identifier))
   (statement
     (assignment
       (identifier)
